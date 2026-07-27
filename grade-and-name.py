@@ -12,6 +12,9 @@ elif grade >= 70:
 elif grade >= 60:
     print(f"{name}, you got a D!")
     print("Your GPA equivalent is: 1.0")
+elif grade == 0:
+    print(f"{name}, input grade is invalid, please enter a valid grade.")
 else:
     print(f"{name}, you got an F!")
-    print("Your GPA equivalent is: 0.0")        
+    print("Your GPA equivalent is: 0.0") 
+           
